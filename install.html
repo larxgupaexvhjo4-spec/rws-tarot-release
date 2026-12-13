@@ -1,0 +1,442 @@
+<!doctype html>
+<html lang="zh-CN">
+  <head>
+    <meta charset="UTF-8" />
+    <meta
+      name="viewport"
+      content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no, viewport-fit=cover"
+    />
+    <meta name="theme-color" content="#E8D1AA" />
+    <link rel="icon" type="image/svg+xml" href="./favicon.svg" />
+    <link rel="apple-touch-icon" sizes="180x180" href="./icons/apple-touch-icon.png" />
+    <title>爱情塔罗 · 官方苹果 iOS 与安卓下载安装中心</title>
+    <style>
+      :root {
+        --bg: #e8d1aa;
+        --panel: #f5e6c8;
+        --card: #fbf3e2;
+        --ink: #241b11;
+        --muted: #6e5a42;
+        --gold: #8e6329;
+        --gold-bg: rgba(142, 99, 41, 0.12);
+        --border: rgba(142, 99, 41, 0.28);
+      }
+      * {
+        box-sizing: border-box;
+        margin: 0;
+        padding: 0;
+        -webkit-tap-highlight-color: transparent;
+      }
+      body {
+        font-family: -apple-system, BlinkMacSystemFont, "PingFang SC", "Hiragino Sans GB", "Microsoft YaHei", sans-serif;
+        background: radial-gradient(circle at 50% 0%, #f3dfb9 0%, #e5ca9c 55%, #d9ba86 100%);
+        color: var(--ink);
+        min-height: 100dvh;
+        padding: max(20px, env(safe-area-inset-top)) 16px max(32px, env(safe-area-inset-bottom));
+        line-height: 1.55;
+      }
+      .wrap {
+        max-width: 480px;
+        margin: 0 auto;
+      }
+      .wechat-tip {
+        display: none;
+        background: #241b11;
+        color: #f7e4bc;
+        border-radius: 16px;
+        padding: 12px 14px;
+        margin-bottom: 14px;
+        font-size: 13px;
+        border: 1px solid rgba(242, 215, 155, 0.35);
+      }
+      .wechat-tip strong {
+        color: #ffd98e;
+      }
+      .hero {
+        background: var(--card);
+        border: 1px solid var(--border);
+        border-radius: 24px;
+        padding: 22px 18px 18px;
+        text-align: center;
+        box-shadow: 0 12px 32px rgba(58, 39, 14, 0.1);
+      }
+      .app-icon {
+        width: 76px;
+        height: 76px;
+        border-radius: 20px;
+        border: 1.5px solid var(--border);
+        box-shadow: 0 8px 20px rgba(11, 14, 23, 0.22);
+      }
+      h1 {
+        font-family: "Songti SC", "STSong", "Noto Serif SC", Georgia, serif;
+        font-size: 23px;
+        margin-top: 10px;
+        letter-spacing: 0.04em;
+      }
+      .badge-row {
+        display: flex;
+        justify-content: center;
+        flex-wrap: wrap;
+        gap: 6px;
+        margin-top: 8px;
+      }
+      .badge {
+        display: inline-block;
+        font-size: 11px;
+        padding: 3px 10px;
+        border-radius: 999px;
+        background: var(--gold-bg);
+        color: var(--gold);
+        border: 1px solid var(--border);
+        font-weight: 600;
+      }
+      .tabs {
+        display: grid;
+        grid-template-columns: 1fr 1fr;
+        gap: 8px;
+        margin-top: 16px;
+        background: var(--panel);
+        padding: 5px;
+        border-radius: 16px;
+        border: 1px solid var(--border);
+      }
+      .tab-btn {
+        border: none;
+        background: transparent;
+        color: var(--muted);
+        font-size: 13px;
+        font-weight: 600;
+        padding: 10px 8px;
+        border-radius: 12px;
+        cursor: pointer;
+        transition: all 0.15s ease;
+      }
+      .tab-btn.active {
+        background: var(--gold);
+        color: #fff9ee;
+        box-shadow: 0 4px 12px rgba(142, 99, 41, 0.25);
+      }
+      .panel {
+        display: none;
+        margin-top: 14px;
+        background: var(--card);
+        border: 1px solid var(--border);
+        border-radius: 22px;
+        padding: 18px 16px;
+        box-shadow: 0 10px 26px rgba(58, 39, 14, 0.08);
+      }
+      .panel.active {
+        display: block;
+      }
+      .section-title {
+        font-size: 14px;
+        font-weight: 700;
+        color: var(--gold);
+        margin-bottom: 6px;
+      }
+      .desc {
+        font-size: 12px;
+        color: var(--muted);
+        margin-bottom: 12px;
+      }
+      .btn-primary {
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        gap: 6px;
+        width: 100%;
+        text-decoration: none;
+        background: var(--gold);
+        color: #fff9ee;
+        font-weight: 600;
+        font-size: 14px;
+        padding: 13px 16px;
+        border-radius: 15px;
+        border: none;
+        box-shadow: 0 6px 16px rgba(142, 99, 41, 0.28);
+        cursor: pointer;
+      }
+      .btn-secondary {
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        gap: 6px;
+        width: 100%;
+        text-decoration: none;
+        background: var(--panel);
+        color: var(--ink);
+        font-weight: 600;
+        font-size: 13px;
+        padding: 11px 14px;
+        border-radius: 14px;
+        border: 1px solid var(--border);
+        margin-top: 8px;
+      }
+      .steps {
+        background: var(--panel);
+        border: 1px solid rgba(142, 99, 41, 0.18);
+        border-radius: 16px;
+        padding: 12px 13px;
+        margin-top: 12px;
+        font-size: 12.5px;
+      }
+      .steps li {
+        list-style: none;
+        margin-bottom: 7px;
+      }
+      .steps li:last-child {
+        margin-bottom: 0;
+      }
+      .step-num {
+        display: inline-flex;
+        align-items: center;
+        justify-content: center;
+        width: 19px;
+        height: 19px;
+        border-radius: 99px;
+        background: var(--gold);
+        color: #fff9ee;
+        font-size: 11px;
+        font-weight: 700;
+        margin-right: 6px;
+      }
+      .divider {
+        height: 1px;
+        background: rgba(142, 99, 41, 0.16);
+        margin: 16px 0;
+      }
+      .notes-box {
+        margin-top: 14px;
+        background: var(--card);
+        border: 1px solid var(--border);
+        border-radius: 20px;
+        padding: 15px 16px;
+      }
+      .notes-list {
+        padding-left: 16px;
+        font-size: 12px;
+        color: var(--ink);
+        margin-top: 6px;
+      }
+      .notes-list li {
+        margin-bottom: 4px;
+      }
+      .footer {
+        text-align: center;
+        font-size: 11px;
+        color: var(--muted);
+        margin-top: 18px;
+        opacity: 0.8;
+      }
+    </style>
+  </head>
+  <body>
+    <div class="wrap">
+      <div id="wechatTip" class="wechat-tip">
+        检测到当前在微信内打开：请点击右上角 <strong>「···」</strong>，选择 <strong>「在默认浏览器 / Safari 中打开」</strong> 即可一键安装到手机桌面。
+      </div>
+
+      <div class="hero">
+        <img src="./icons/apple-touch-icon.png" alt="爱情塔罗" class="app-icon" />
+        <h1>爱情塔罗</h1>
+        <div class="badge-row">
+          <span class="badge" id="verBadge">最新版本 v1.0.4</span>
+          <span class="badge">支持应用内自动更新</span>
+          <span class="badge">78张韦特全图鉴</span>
+        </div>
+
+        <div class="tabs">
+          <button type="button" id="tabIos" class="tab-btn active" onclick="switchTab('ios')">
+            苹果 iOS 端（iPhone/iPad）
+          </button>
+          <button type="button" id="tabAndroid" class="tab-btn" onclick="switchTab('android')">
+            安卓 Android 端
+          </button>
+        </div>
+      </div>
+
+      <!-- 苹果 iOS 面板 -->
+      <div id="panelIos" class="panel active">
+        <div class="section-title">方式一（最推荐）：苹果免签桌面独立版</div>
+        <p class="desc">
+          无需 App Store 审核、永不掉签、国内免梯子直连；安装后在主屏幕生成独立全屏应用图标，后续发布新版本打开即自动更新。
+        </p>
+        <a href="./" class="btn-primary">打开苹果版并添加到主屏幕</a>
+
+        <ul class="steps">
+          <li><span class="step-num">1</span>使用苹果自带 <strong>Safari 浏览器</strong> 点击上方按钮进入应用</li>
+          <li><span class="step-num">2</span>点击屏幕下方（或顶部）的 <strong>「分享」</strong> 图标（方框向上箭头）</li>
+          <li><span class="step-num">3</span>下滑点击 <strong>「添加到主屏幕」→「添加」</strong>，桌面即刻生成全屏《爱情塔罗》</li>
+        </ul>
+
+        <div class="divider"></div>
+
+        <div class="section-title">方式二：一键下载苹果桌面描述文件 (.mobileconfig)</div>
+        <p class="desc">
+          点击下方按钮允许下载描述文件，随后前往 iPhone「设置 → 已下载描述文件 → 安装」，即可一键把全屏《爱情塔罗》安装到桌面（同样支持自动更新）。
+        </p>
+        <a
+          id="btnMobileconfig"
+          href="./aiqing-tarot-ios.mobileconfig"
+          onclick="return installIosProfile(event)"
+          class="btn-secondary"
+        >
+          一键安装苹果桌面描述文件 (.mobileconfig)
+        </a>
+
+        <div class="divider"></div>
+
+        <div class="section-title">方式三：苹果原生 .ipa 安装包（供自签工具使用）</div>
+        <p class="desc">
+          由 Xcode 编译的原生 iOS 包，适用于使用电脑端爱思助手、AltStore 或 Sideloadly 自签安装的用户（普通 iPhone 用户请直接使用上方方式一或方式二，无需电脑且自动更新）。
+        </p>
+        <a
+          id="btnIpa1"
+          href="https://hk.gh-proxy.org/https://github.com/larxgupaexvhjo4-spec/rws-tarot-release/releases/latest/download/aiqing-tarot-ios-latest.ipa"
+          class="btn-secondary"
+        >
+          下载原生 iOS 安装包 (.ipa · 香港高速通道)
+        </a>
+        <a
+          id="btnIpa2"
+          href="https://gh-proxy.org/https://github.com/larxgupaexvhjo4-spec/rws-tarot-release/releases/latest/download/aiqing-tarot-ios-latest.ipa"
+          class="btn-secondary"
+        >
+          下载原生 iOS 安装包 (.ipa · 备用加速通道)
+        </a>
+      </div>
+
+      <!-- 安卓 Android 面板 -->
+      <div id="panelAndroid" class="panel">
+        <div class="section-title">安卓官方签名安装包 (.apk)</div>
+        <p class="desc">
+          国内手机免梯子直连下载，采用固定数字签名，覆盖安装自动保留全部历史抽牌记录，且内置自动更新检测。
+        </p>
+        <a
+          id="btnApk1"
+          href="https://hk.gh-proxy.org/https://github.com/larxgupaexvhjo4-spec/rws-tarot-release/releases/latest/download/aiqing-tarot-release-signed.apk"
+          class="btn-primary"
+        >
+          立即下载安卓版 APK（通道一 · 香港高速）
+        </a>
+        <a
+          id="btnApk2"
+          href="https://gh-proxy.org/https://github.com/larxgupaexvhjo4-spec/rws-tarot-release/releases/latest/download/aiqing-tarot-release-signed.apk"
+          class="btn-secondary"
+        >
+          安卓备用下载（通道二 · 主加速节点）
+        </a>
+        <a
+          id="btnApk3"
+          href="https://gh-proxy.com/https://github.com/larxgupaexvhjo4-spec/rws-tarot-release/releases/latest/download/aiqing-tarot-release-signed.apk"
+          class="btn-secondary"
+        >
+          安卓备用下载（通道三 · 镜像节点）
+        </a>
+      </div>
+
+      <div class="notes-box">
+        <div class="section-title">最近更新内容</div>
+        <ul id="notesList" class="notes-list">
+          <li>支持苹果 iOS 免签桌面独立版与安卓双端应用内自动更新</li>
+          <li>优化 78 张塔罗牌图鉴缩略图与洗牌牌流丝滑帧率</li>
+        </ul>
+      </div>
+
+      <p class="footer">爱情塔罗 · 作者：柳树·有狐</p>
+    </div>
+
+    <script>
+      var fallbackMobileconfigUrl =
+        'https://hk.gh-proxy.org/https://github.com/larxgupaexvhjo4-spec/rws-tarot-release/releases/latest/download/aiqing-tarot-ios.mobileconfig';
+
+      function installIosProfile(ev) {
+        if (ev && ev.preventDefault) ev.preventDefault();
+        fetch('./aiqing-tarot-ios.mobileconfig?t=' + Date.now(), { cache: 'no-store' })
+          .then(function (r) {
+            if (!r.ok) throw new Error('bad status');
+            return r.arrayBuffer();
+          })
+          .then(function (buf) {
+            var bytes = new Uint8Array(buf);
+            var bin = '';
+            for (var i = 0; i < bytes.length; i++) {
+              bin += String.fromCharCode(bytes[i]);
+            }
+            window.location.href =
+              'data:application/x-apple-aspen-config;base64,' + window.btoa(bin);
+          })
+          .catch(function () {
+            window.location.href = fallbackMobileconfigUrl;
+          });
+        return false;
+      }
+
+      function switchTab(tab) {
+        var isIos = tab === 'ios';
+        document.getElementById('tabIos').className = 'tab-btn' + (isIos ? ' active' : '');
+        document.getElementById('tabAndroid').className = 'tab-btn' + (!isIos ? ' active' : '');
+        document.getElementById('panelIos').className = 'panel' + (isIos ? ' active' : '');
+        document.getElementById('panelAndroid').className = 'panel' + (!isIos ? ' active' : '');
+      }
+
+      (function init() {
+        var ua = navigator.userAgent || '';
+        if (/MicroMessenger/i.test(ua)) {
+          document.getElementById('wechatTip').style.display = 'block';
+        }
+        if (/Android/i.test(ua)) {
+          switchTab('android');
+        } else {
+          switchTab('ios');
+        }
+
+        var repo = 'larxgupaexvhjo4-spec/rws-tarot-release';
+        var ts = Math.floor(Date.now() / 30000);
+        var manifestCandidates = [
+          './version.json?t=' + Date.now(),
+          'https://gh-proxy.org/https://raw.githubusercontent.com/' + repo + '/main/version.json?t=' + ts,
+          'https://cdn.jsdelivr.net/gh/' + repo + '@main/version.json'
+        ];
+
+        function tryFetch(idx) {
+          if (idx >= manifestCandidates.length) return;
+          fetch(manifestCandidates[idx], { cache: 'no-store' })
+            .then(function (r) {
+              if (!r.ok) throw new Error('not ok');
+              return r.json();
+            })
+            .then(function (m) {
+              if (!m || !m.version) throw new Error('invalid');
+              document.getElementById('verBadge').textContent = '最新版本 v' + m.version;
+              if (Array.isArray(m.apkUrls) && m.apkUrls.length > 0) {
+                if (m.apkUrls[0]) document.getElementById('btnApk1').href = m.apkUrls[0];
+                if (m.apkUrls[1]) document.getElementById('btnApk2').href = m.apkUrls[1];
+                if (m.apkUrls[2]) document.getElementById('btnApk3').href = m.apkUrls[2];
+              }
+              if (Array.isArray(m.mobileconfigUrls) && m.mobileconfigUrls[0]) {
+                fallbackMobileconfigUrl = m.mobileconfigUrls[0];
+              }
+              if (Array.isArray(m.ipaUrls) && m.ipaUrls.length > 0) {
+                if (m.ipaUrls[0]) document.getElementById('btnIpa1').href = m.ipaUrls[0];
+                if (m.ipaUrls[1]) document.getElementById('btnIpa2').href = m.ipaUrls[1];
+              }
+              if (Array.isArray(m.notes) && m.notes.length > 0) {
+                var ul = document.getElementById('notesList');
+                ul.innerHTML = '';
+                m.notes.forEach(function (n) {
+                  var li = document.createElement('li');
+                  li.textContent = n;
+                  ul.appendChild(li);
+                });
+              }
+            })
+            .catch(function () {
+              tryFetch(idx + 1);
+            });
+        }
+        tryFetch(0);
+      })();
+    </script>
+  </body>
+</html>

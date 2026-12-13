@@ -1,0 +1,2 @@
+# Place converted Rider-Waite-Smith card WebP images here ({id}.webp).
+# Run `npm run convert-cards` (added in Stage 4) to convert source images and update src/data/cardImageManifest.ts.
