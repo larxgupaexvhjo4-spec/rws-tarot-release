@@ -1,20 +1,37 @@
 {
-  "version": "1.0.3",
-  "versionCode": 4,
-  "publishedAt": "2026-12-13T02:02:11.141Z",
+  "version": "1.0.4",
+  "versionCode": 5,
+  "publishedAt": "2026-12-13T03:01:25.523Z",
   "forceUpdate": false,
   "notes": [
-    "全面流畅度优化：洗牌、切牌、抽牌与图鉴滑动大幅提速",
-    "首页流动牌堆去除阴影并改为丝滑硬件动画",
-    "重塑浅色羊毛皮细腻绒毛质感",
-    "联系窗口排版修正，记录与设置页精简"
+    "新增苹果 iOS 免签桌面独立版与原生安装包双端支持",
+    "实现苹果端应用内一键热更新与安卓端自动覆盖升级",
+    "78 张牌面升级为独立持久缓存池，版本升级秒速完成"
   ],
-  "apkUrl": "https://github.com/larxgupaexvhjo4-spec/rws-tarot-release/releases/download/v1.0.3/aiqing-tarot-v1.0.3.apk",
+  "apkUrl": "https://github.com/larxgupaexvhjo4-spec/rws-tarot-release/releases/download/v1.0.4/aiqing-tarot-v1.0.4.apk",
   "apkUrls": [
-    "https://hk.gh-proxy.org/https://github.com/larxgupaexvhjo4-spec/rws-tarot-release/releases/download/v1.0.3/aiqing-tarot-v1.0.3.apk",
-    "https://gh-proxy.org/https://github.com/larxgupaexvhjo4-spec/rws-tarot-release/releases/download/v1.0.3/aiqing-tarot-v1.0.3.apk",
-    "https://gh-proxy.com/https://github.com/larxgupaexvhjo4-spec/rws-tarot-release/releases/download/v1.0.3/aiqing-tarot-v1.0.3.apk",
-    "https://ghproxy.net/https://github.com/larxgupaexvhjo4-spec/rws-tarot-release/releases/download/v1.0.3/aiqing-tarot-v1.0.3.apk",
-    "https://github.com/larxgupaexvhjo4-spec/rws-tarot-release/releases/download/v1.0.3/aiqing-tarot-v1.0.3.apk"
+    "https://hk.gh-proxy.org/https://github.com/larxgupaexvhjo4-spec/rws-tarot-release/releases/download/v1.0.4/aiqing-tarot-v1.0.4.apk",
+    "https://gh-proxy.org/https://github.com/larxgupaexvhjo4-spec/rws-tarot-release/releases/download/v1.0.4/aiqing-tarot-v1.0.4.apk",
+    "https://gh-proxy.com/https://github.com/larxgupaexvhjo4-spec/rws-tarot-release/releases/download/v1.0.4/aiqing-tarot-v1.0.4.apk",
+    "https://ghproxy.net/https://github.com/larxgupaexvhjo4-spec/rws-tarot-release/releases/download/v1.0.4/aiqing-tarot-v1.0.4.apk",
+    "https://github.com/larxgupaexvhjo4-spec/rws-tarot-release/releases/download/v1.0.4/aiqing-tarot-v1.0.4.apk"
+  ],
+  "iosWebUrl": "https://larxgupaexvhjo4-spec.github.io/rws-tarot-release/",
+  "installPageUrl": "https://larxgupaexvhjo4-spec.github.io/rws-tarot-release/install.html",
+  "mobileconfigUrl": "https://github.com/larxgupaexvhjo4-spec/rws-tarot-release/releases/download/v1.0.4/aiqing-tarot-ios.mobileconfig",
+  "mobileconfigUrls": [
+    "https://hk.gh-proxy.org/https://github.com/larxgupaexvhjo4-spec/rws-tarot-release/releases/download/v1.0.4/aiqing-tarot-ios.mobileconfig",
+    "https://gh-proxy.org/https://github.com/larxgupaexvhjo4-spec/rws-tarot-release/releases/download/v1.0.4/aiqing-tarot-ios.mobileconfig",
+    "https://gh-proxy.com/https://github.com/larxgupaexvhjo4-spec/rws-tarot-release/releases/download/v1.0.4/aiqing-tarot-ios.mobileconfig",
+    "https://ghproxy.net/https://github.com/larxgupaexvhjo4-spec/rws-tarot-release/releases/download/v1.0.4/aiqing-tarot-ios.mobileconfig",
+    "https://github.com/larxgupaexvhjo4-spec/rws-tarot-release/releases/download/v1.0.4/aiqing-tarot-ios.mobileconfig"
+  ],
+  "ipaUrl": "https://github.com/larxgupaexvhjo4-spec/rws-tarot-release/releases/download/v1.0.4/aiqing-tarot-v1.0.4.ipa",
+  "ipaUrls": [
+    "https://hk.gh-proxy.org/https://github.com/larxgupaexvhjo4-spec/rws-tarot-release/releases/download/v1.0.4/aiqing-tarot-v1.0.4.ipa",
+    "https://gh-proxy.org/https://github.com/larxgupaexvhjo4-spec/rws-tarot-release/releases/download/v1.0.4/aiqing-tarot-v1.0.4.ipa",
+    "https://gh-proxy.com/https://github.com/larxgupaexvhjo4-spec/rws-tarot-release/releases/download/v1.0.4/aiqing-tarot-v1.0.4.ipa",
+    "https://ghproxy.net/https://github.com/larxgupaexvhjo4-spec/rws-tarot-release/releases/download/v1.0.4/aiqing-tarot-v1.0.4.ipa",
+    "https://github.com/larxgupaexvhjo4-spec/rws-tarot-release/releases/download/v1.0.4/aiqing-tarot-v1.0.4.ipa"
   ]
 }
