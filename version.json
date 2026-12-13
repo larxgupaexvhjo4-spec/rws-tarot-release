@@ -1,19 +1,17 @@
 {
-  "version": "1.0.1",
-  "versionCode": 2,
-  "publishedAt": "2026-12-13T01:32:44.346Z",
+  "version": "1.0.2",
+  "versionCode": 3,
+  "publishedAt": "2026-12-13T01:43:11.950Z",
   "forceUpdate": false,
   "notes": [
-    "应用正式定名为「爱情塔罗」，配备专属固定数字签名",
-    "新增应用内自动检测新版本与多通道免梯子高速覆盖升级",
-    "优化椭圆星环抽牌二次确认提示、1.5 秒洗牌仪式与首页居中联系窗"
+    "更新塔罗师 Leona 联系信息与专属微信号"
   ],
-  "apkUrl": "https://github.com/larxgupaexvhjo4-spec/rws-tarot-release/releases/download/v1.0.1/aiqing-tarot-v1.0.1.apk",
+  "apkUrl": "https://github.com/larxgupaexvhjo4-spec/rws-tarot-release/releases/download/v1.0.2/aiqing-tarot-v1.0.2.apk",
   "apkUrls": [
-    "https://hk.gh-proxy.org/https://github.com/larxgupaexvhjo4-spec/rws-tarot-release/releases/download/v1.0.1/aiqing-tarot-v1.0.1.apk",
-    "https://gh-proxy.org/https://github.com/larxgupaexvhjo4-spec/rws-tarot-release/releases/download/v1.0.1/aiqing-tarot-v1.0.1.apk",
-    "https://gh-proxy.com/https://github.com/larxgupaexvhjo4-spec/rws-tarot-release/releases/download/v1.0.1/aiqing-tarot-v1.0.1.apk",
-    "https://ghproxy.net/https://github.com/larxgupaexvhjo4-spec/rws-tarot-release/releases/download/v1.0.1/aiqing-tarot-v1.0.1.apk",
-    "https://github.com/larxgupaexvhjo4-spec/rws-tarot-release/releases/download/v1.0.1/aiqing-tarot-v1.0.1.apk"
+    "https://hk.gh-proxy.org/https://github.com/larxgupaexvhjo4-spec/rws-tarot-release/releases/download/v1.0.2/aiqing-tarot-v1.0.2.apk",
+    "https://gh-proxy.org/https://github.com/larxgupaexvhjo4-spec/rws-tarot-release/releases/download/v1.0.2/aiqing-tarot-v1.0.2.apk",
+    "https://gh-proxy.com/https://github.com/larxgupaexvhjo4-spec/rws-tarot-release/releases/download/v1.0.2/aiqing-tarot-v1.0.2.apk",
+    "https://ghproxy.net/https://github.com/larxgupaexvhjo4-spec/rws-tarot-release/releases/download/v1.0.2/aiqing-tarot-v1.0.2.apk",
+    "https://github.com/larxgupaexvhjo4-spec/rws-tarot-release/releases/download/v1.0.2/aiqing-tarot-v1.0.2.apk"
   ]
 }
