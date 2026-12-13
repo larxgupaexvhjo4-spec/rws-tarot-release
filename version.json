@@ -1,17 +1,20 @@
 {
-  "version": "1.0.2",
-  "versionCode": 3,
-  "publishedAt": "2026-12-13T01:43:11.950Z",
+  "version": "1.0.3",
+  "versionCode": 4,
+  "publishedAt": "2026-12-13T02:02:11.141Z",
   "forceUpdate": false,
   "notes": [
-    "更新塔罗师 Leona 联系信息与专属微信号"
+    "全面流畅度优化：洗牌、切牌、抽牌与图鉴滑动大幅提速",
+    "首页流动牌堆去除阴影并改为丝滑硬件动画",
+    "重塑浅色羊毛皮细腻绒毛质感",
+    "联系窗口排版修正，记录与设置页精简"
   ],
-  "apkUrl": "https://github.com/larxgupaexvhjo4-spec/rws-tarot-release/releases/download/v1.0.2/aiqing-tarot-v1.0.2.apk",
+  "apkUrl": "https://github.com/larxgupaexvhjo4-spec/rws-tarot-release/releases/download/v1.0.3/aiqing-tarot-v1.0.3.apk",
   "apkUrls": [
-    "https://hk.gh-proxy.org/https://github.com/larxgupaexvhjo4-spec/rws-tarot-release/releases/download/v1.0.2/aiqing-tarot-v1.0.2.apk",
-    "https://gh-proxy.org/https://github.com/larxgupaexvhjo4-spec/rws-tarot-release/releases/download/v1.0.2/aiqing-tarot-v1.0.2.apk",
-    "https://gh-proxy.com/https://github.com/larxgupaexvhjo4-spec/rws-tarot-release/releases/download/v1.0.2/aiqing-tarot-v1.0.2.apk",
-    "https://ghproxy.net/https://github.com/larxgupaexvhjo4-spec/rws-tarot-release/releases/download/v1.0.2/aiqing-tarot-v1.0.2.apk",
-    "https://github.com/larxgupaexvhjo4-spec/rws-tarot-release/releases/download/v1.0.2/aiqing-tarot-v1.0.2.apk"
+    "https://hk.gh-proxy.org/https://github.com/larxgupaexvhjo4-spec/rws-tarot-release/releases/download/v1.0.3/aiqing-tarot-v1.0.3.apk",
+    "https://gh-proxy.org/https://github.com/larxgupaexvhjo4-spec/rws-tarot-release/releases/download/v1.0.3/aiqing-tarot-v1.0.3.apk",
+    "https://gh-proxy.com/https://github.com/larxgupaexvhjo4-spec/rws-tarot-release/releases/download/v1.0.3/aiqing-tarot-v1.0.3.apk",
+    "https://ghproxy.net/https://github.com/larxgupaexvhjo4-spec/rws-tarot-release/releases/download/v1.0.3/aiqing-tarot-v1.0.3.apk",
+    "https://github.com/larxgupaexvhjo4-spec/rws-tarot-release/releases/download/v1.0.3/aiqing-tarot-v1.0.3.apk"
   ]
 }
