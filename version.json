@@ -1,7 +1,7 @@
 {
   "version": "1.0.6",
   "versionCode": 7,
-  "publishedAt": "2026-12-13T03:48:55.025Z",
+  "publishedAt": "2026-12-24T05:43:44.605Z",
   "forceUpdate": false,
   "activeKeyHash": "e9048dfebcf4ed850b19d5710510d08c17b800e3bf1f461bce30bfb65ca4c14a",
   "installPayment": {
@@ -29,22 +29,5 @@
     "https://ghproxy.net/https://github.com/larxgupaexvhjo4-spec/rws-tarot-release/releases/download/v1.0.6/aiqing-tarot-v1.0.6.apk",
     "https://github.com/larxgupaexvhjo4-spec/rws-tarot-release/releases/download/v1.0.6/aiqing-tarot-v1.0.6.apk"
   ],
-  "iosWebUrl": "https://larxgupaexvhjo4-spec.github.io/rws-tarot-release/",
-  "installPageUrl": "https://larxgupaexvhjo4-spec.github.io/rws-tarot-release/install.html",
-  "mobileconfigUrl": "https://github.com/larxgupaexvhjo4-spec/rws-tarot-release/releases/download/v1.0.6/aiqing-tarot-ios.mobileconfig",
-  "mobileconfigUrls": [
-    "https://hk.gh-proxy.org/https://github.com/larxgupaexvhjo4-spec/rws-tarot-release/releases/download/v1.0.6/aiqing-tarot-ios.mobileconfig",
-    "https://gh-proxy.org/https://github.com/larxgupaexvhjo4-spec/rws-tarot-release/releases/download/v1.0.6/aiqing-tarot-ios.mobileconfig",
-    "https://gh-proxy.com/https://github.com/larxgupaexvhjo4-spec/rws-tarot-release/releases/download/v1.0.6/aiqing-tarot-ios.mobileconfig",
-    "https://ghproxy.net/https://github.com/larxgupaexvhjo4-spec/rws-tarot-release/releases/download/v1.0.6/aiqing-tarot-ios.mobileconfig",
-    "https://github.com/larxgupaexvhjo4-spec/rws-tarot-release/releases/download/v1.0.6/aiqing-tarot-ios.mobileconfig"
-  ],
-  "ipaUrl": "https://github.com/larxgupaexvhjo4-spec/rws-tarot-release/releases/download/v1.0.6/aiqing-tarot-v1.0.6.ipa",
-  "ipaUrls": [
-    "https://hk.gh-proxy.org/https://github.com/larxgupaexvhjo4-spec/rws-tarot-release/releases/download/v1.0.6/aiqing-tarot-v1.0.6.ipa",
-    "https://gh-proxy.org/https://github.com/larxgupaexvhjo4-spec/rws-tarot-release/releases/download/v1.0.6/aiqing-tarot-v1.0.6.ipa",
-    "https://gh-proxy.com/https://github.com/larxgupaexvhjo4-spec/rws-tarot-release/releases/download/v1.0.6/aiqing-tarot-v1.0.6.ipa",
-    "https://ghproxy.net/https://github.com/larxgupaexvhjo4-spec/rws-tarot-release/releases/download/v1.0.6/aiqing-tarot-v1.0.6.ipa",
-    "https://github.com/larxgupaexvhjo4-spec/rws-tarot-release/releases/download/v1.0.6/aiqing-tarot-v1.0.6.ipa"
-  ]
+  "installPageUrl": "https://larxgupaexvhjo4-spec.github.io/rws-tarot-release/install.html"
 }
