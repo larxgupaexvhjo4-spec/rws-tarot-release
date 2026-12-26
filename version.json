@@ -1,7 +1,7 @@
 {
-  "version": "2.3.0",
-  "versionCode": 23,
-  "publishedAt": "2026-12-26T06:45:57.046Z",
+  "version": "2.4.0",
+  "versionCode": 24,
+  "publishedAt": "2026-12-26T09:44:28.072Z",
   "forceUpdate": false,
   "activeKeyHash": "e9048dfebcf4ed850b19d5710510d08c17b800e3bf1f461bce30bfb65ca4c14a",
   "installPayment": {
@@ -10,11 +10,12 @@
     "platformName": "微信 / 支付宝"
   },
   "notes": [
-    "塔罗起源扩充至 68 个事件：新增 18 个节点，从 1377 年欧洲首次纸牌文献到手机 App 与 AI 时代",
-    "起源事件三级分级：一级里程碑 14、二级重要 24、三级细节 30，上方开关自由组合展示，默认展示一+二级",
-    "新增关系图视图：68 事件按纪元上色、级别定大小、关联连线，拖动平移、双指缩放，点节点高亮关联",
-    "每个事件详情新增「关联事件」，因果/传承/影响/同源一键跳转",
-    "覆盖升级保留全部激活与占卜记录"
+    "底栏「图鉴」改为「起源」：起源页分时间线 / 关系图 / 历代塔罗牌三模块，正逆位图鉴搬入学习页",
+    "关系图升级 3D 立体星图：拖动旋转、双指缩放、静止缓慢自转，点节点高亮关联并进入查看",
+    "59 副历代塔罗牌加入关系图（菱形节点），与所属纪元事件相连，点按直达牌组详情",
+    "起源级别改罗马数字 Ⅰ/Ⅱ/Ⅲ，默认全部展示，上方勾选自由组合",
+    "学习页新增正逆位图鉴读牌徽章 12 枚：已学面数与已掌握进度自动统计，解锁有提示",
+    "覆盖升级保留全部激活、占卜与学习记录"
   ],
   "payment": {
     "enabled": false,
@@ -23,13 +24,13 @@
     "purchaseUrl": "",
     "platformName": "微信 / 支付宝"
   },
-  "apkUrl": "https://github.com/larxgupaexvhjo4-spec/rws-tarot-release/releases/download/v2.3.0/aiqing-tarot-v2.3.0.apk",
+  "apkUrl": "https://github.com/larxgupaexvhjo4-spec/rws-tarot-release/releases/download/v2.4.0/aiqing-tarot-v2.4.0.apk",
   "apkUrls": [
-    "https://hk.gh-proxy.org/https://github.com/larxgupaexvhjo4-spec/rws-tarot-release/releases/download/v2.3.0/aiqing-tarot-v2.3.0.apk",
-    "https://gh-proxy.org/https://github.com/larxgupaexvhjo4-spec/rws-tarot-release/releases/download/v2.3.0/aiqing-tarot-v2.3.0.apk",
-    "https://gh-proxy.com/https://github.com/larxgupaexvhjo4-spec/rws-tarot-release/releases/download/v2.3.0/aiqing-tarot-v2.3.0.apk",
-    "https://ghproxy.net/https://github.com/larxgupaexvhjo4-spec/rws-tarot-release/releases/download/v2.3.0/aiqing-tarot-v2.3.0.apk",
-    "https://github.com/larxgupaexvhjo4-spec/rws-tarot-release/releases/download/v2.3.0/aiqing-tarot-v2.3.0.apk"
+    "https://hk.gh-proxy.org/https://github.com/larxgupaexvhjo4-spec/rws-tarot-release/releases/download/v2.4.0/aiqing-tarot-v2.4.0.apk",
+    "https://gh-proxy.org/https://github.com/larxgupaexvhjo4-spec/rws-tarot-release/releases/download/v2.4.0/aiqing-tarot-v2.4.0.apk",
+    "https://gh-proxy.com/https://github.com/larxgupaexvhjo4-spec/rws-tarot-release/releases/download/v2.4.0/aiqing-tarot-v2.4.0.apk",
+    "https://ghproxy.net/https://github.com/larxgupaexvhjo4-spec/rws-tarot-release/releases/download/v2.4.0/aiqing-tarot-v2.4.0.apk",
+    "https://github.com/larxgupaexvhjo4-spec/rws-tarot-release/releases/download/v2.4.0/aiqing-tarot-v2.4.0.apk"
   ],
   "installPageUrl": "https://larxgupaexvhjo4-spec.github.io/rws-tarot-release/install.html"
 }
