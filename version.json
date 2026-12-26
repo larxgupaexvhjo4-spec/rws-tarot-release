@@ -1,7 +1,7 @@
 {
-  "version": "2.2.2",
-  "versionCode": 21,
-  "publishedAt": "2026-12-26T06:13:43.019Z",
+  "version": "2.2.3",
+  "versionCode": 22,
+  "publishedAt": "2026-12-26T06:18:51.090Z",
   "forceUpdate": false,
   "activeKeyHash": "e9048dfebcf4ed850b19d5710510d08c17b800e3bf1f461bce30bfb65ca4c14a",
   "installPayment": {
@@ -10,10 +10,10 @@
     "platformName": "微信 / 支付宝"
   },
   "notes": [
-    "流畅度优化：页面空闲预加载，点底部 Tab 不再现加载卡顿",
-    "洗牌桌渲染优化，搓牌更跟手",
-    "长列表滚动优化，历史/学习/图鉴滑动更顺",
-    "减少无谓重渲染，打字与切换更轻快",
+    "切牌/抽牌/解析流畅度定向优化，点牌不再卡顿",
+    "新增陀螺仪倾斜开关（更多页设置，默认关闭更流畅，可手动开启）",
+    "78 张牌环与切牌牌带去掉逐张烫金反光层，拖动按帧合并更新",
+    "解析页长区块屏外跳过渲染，滚动更顺",
     "覆盖升级保留全部激活与占卜记录"
   ],
   "payment": {
@@ -23,13 +23,13 @@
     "purchaseUrl": "",
     "platformName": "微信 / 支付宝"
   },
-  "apkUrl": "https://github.com/larxgupaexvhjo4-spec/rws-tarot-release/releases/download/v2.2.2/aiqing-tarot-v2.2.2.apk",
+  "apkUrl": "https://github.com/larxgupaexvhjo4-spec/rws-tarot-release/releases/download/v2.2.3/aiqing-tarot-v2.2.3.apk",
   "apkUrls": [
-    "https://hk.gh-proxy.org/https://github.com/larxgupaexvhjo4-spec/rws-tarot-release/releases/download/v2.2.2/aiqing-tarot-v2.2.2.apk",
-    "https://gh-proxy.org/https://github.com/larxgupaexvhjo4-spec/rws-tarot-release/releases/download/v2.2.2/aiqing-tarot-v2.2.2.apk",
-    "https://gh-proxy.com/https://github.com/larxgupaexvhjo4-spec/rws-tarot-release/releases/download/v2.2.2/aiqing-tarot-v2.2.2.apk",
-    "https://ghproxy.net/https://github.com/larxgupaexvhjo4-spec/rws-tarot-release/releases/download/v2.2.2/aiqing-tarot-v2.2.2.apk",
-    "https://github.com/larxgupaexvhjo4-spec/rws-tarot-release/releases/download/v2.2.2/aiqing-tarot-v2.2.2.apk"
+    "https://hk.gh-proxy.org/https://github.com/larxgupaexvhjo4-spec/rws-tarot-release/releases/download/v2.2.3/aiqing-tarot-v2.2.3.apk",
+    "https://gh-proxy.org/https://github.com/larxgupaexvhjo4-spec/rws-tarot-release/releases/download/v2.2.3/aiqing-tarot-v2.2.3.apk",
+    "https://gh-proxy.com/https://github.com/larxgupaexvhjo4-spec/rws-tarot-release/releases/download/v2.2.3/aiqing-tarot-v2.2.3.apk",
+    "https://ghproxy.net/https://github.com/larxgupaexvhjo4-spec/rws-tarot-release/releases/download/v2.2.3/aiqing-tarot-v2.2.3.apk",
+    "https://github.com/larxgupaexvhjo4-spec/rws-tarot-release/releases/download/v2.2.3/aiqing-tarot-v2.2.3.apk"
   ],
   "installPageUrl": "https://larxgupaexvhjo4-spec.github.io/rws-tarot-release/install.html"
 }
