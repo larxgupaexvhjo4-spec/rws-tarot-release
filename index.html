@@ -1,0 +1,275 @@
+<!doctype html>
+<html lang="zh-CN">
+  <head>
+    <meta charset="UTF-8" />
+    <meta
+      name="viewport"
+      content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no, viewport-fit=cover"
+    />
+    <meta name="theme-color" content="#E8D1AA" />
+    <link rel="icon" type="image/svg+xml" href="./favicon.svg" />
+    <link rel="apple-touch-icon" sizes="180x180" href="./icons/apple-touch-icon.png" />
+    <title>爱情塔罗 · 官方安卓下载安装中心</title>
+    <style>
+      :root {
+        --bg: #e8d1aa;
+        --panel: #f5e6c8;
+        --card: #fbf3e2;
+        --ink: #241b11;
+        --muted: #6e5a42;
+        --gold: #8e6329;
+        --gold-bg: rgba(142, 99, 41, 0.12);
+        --border: rgba(142, 99, 41, 0.28);
+      }
+      * {
+        box-sizing: border-box;
+        margin: 0;
+        padding: 0;
+        -webkit-tap-highlight-color: transparent;
+      }
+      body {
+        font-family: -apple-system, BlinkMacSystemFont, "PingFang SC", "Hiragino Sans GB", "Microsoft YaHei", sans-serif;
+        background: radial-gradient(circle at 50% 0%, #f3dfb9 0%, #e5ca9c 55%, #d9ba86 100%);
+        color: var(--ink);
+        min-height: 100dvh;
+        padding: max(20px, env(safe-area-inset-top)) 16px max(32px, env(safe-area-inset-bottom));
+        line-height: 1.55;
+      }
+      .wrap {
+        max-width: 480px;
+        margin: 0 auto;
+      }
+      .wechat-tip {
+        display: none;
+        background: #241b11;
+        color: #f7e4bc;
+        border-radius: 16px;
+        padding: 12px 14px;
+        margin-bottom: 14px;
+        font-size: 13px;
+        border: 1px solid rgba(242, 215, 155, 0.35);
+      }
+      .wechat-tip strong {
+        color: #ffd98e;
+      }
+      .hero {
+        background: var(--card);
+        border: 1px solid var(--border);
+        border-radius: 24px;
+        padding: 22px 18px 18px;
+        text-align: center;
+        box-shadow: 0 12px 32px rgba(58, 39, 14, 0.1);
+      }
+      .app-icon {
+        width: 76px;
+        height: 76px;
+        border-radius: 20px;
+        border: 1.5px solid var(--border);
+        box-shadow: 0 8px 20px rgba(11, 14, 23, 0.22);
+      }
+      h1 {
+        font-family: "Songti SC", "STSong", "Noto Serif SC", Georgia, serif;
+        font-size: 23px;
+        margin-top: 10px;
+        letter-spacing: 0.04em;
+      }
+      .badge-row {
+        display: flex;
+        justify-content: center;
+        flex-wrap: wrap;
+        gap: 6px;
+        margin-top: 8px;
+      }
+      .badge {
+        display: inline-block;
+        font-size: 11px;
+        padding: 3px 10px;
+        border-radius: 999px;
+        background: var(--gold-bg);
+        color: var(--gold);
+        border: 1px solid var(--border);
+        font-weight: 600;
+      }
+      .panel {
+        display: block;
+        margin-top: 14px;
+        background: var(--card);
+        border: 1px solid var(--border);
+        border-radius: 22px;
+        padding: 18px 16px;
+        box-shadow: 0 10px 26px rgba(58, 39, 14, 0.08);
+      }
+      .section-title {
+        font-size: 14px;
+        font-weight: 700;
+        color: var(--gold);
+        margin-bottom: 6px;
+      }
+      .desc {
+        font-size: 12px;
+        color: var(--muted);
+        margin-bottom: 12px;
+      }
+      .btn-primary {
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        gap: 6px;
+        width: 100%;
+        text-decoration: none;
+        background: var(--gold);
+        color: #fff9ee;
+        font-weight: 600;
+        font-size: 14px;
+        padding: 13px 16px;
+        border-radius: 15px;
+        border: none;
+        box-shadow: 0 6px 16px rgba(142, 99, 41, 0.28);
+        cursor: pointer;
+      }
+      .btn-secondary {
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        gap: 6px;
+        width: 100%;
+        text-decoration: none;
+        background: var(--panel);
+        color: var(--ink);
+        font-weight: 600;
+        font-size: 13px;
+        padding: 11px 14px;
+        border-radius: 14px;
+        border: 1px solid var(--border);
+        margin-top: 8px;
+      }
+      .notes-box {
+        margin-top: 14px;
+        background: var(--card);
+        border: 1px solid var(--border);
+        border-radius: 20px;
+        padding: 15px 16px;
+      }
+      .notes-list {
+        padding-left: 16px;
+        font-size: 12px;
+        color: var(--ink);
+        margin-top: 6px;
+      }
+      .notes-list li {
+        margin-bottom: 4px;
+      }
+      .footer {
+        text-align: center;
+        font-size: 11px;
+        color: var(--muted);
+        margin-top: 18px;
+        opacity: 0.8;
+      }
+    </style>
+  </head>
+  <body>
+    <div class="wrap">
+      <div id="wechatTip" class="wechat-tip">
+        检测到当前在微信内打开：请点击右上角 <strong>「···」</strong>，选择 <strong>「在默认浏览器中打开」</strong> 即可下载安卓安装包。
+      </div>
+
+      <div class="hero">
+        <img src="./icons/apple-touch-icon.png" alt="爱情塔罗" class="app-icon" />
+        <h1>爱情塔罗</h1>
+        <div class="badge-row">
+          <span class="badge" id="verBadge">最新版本加载中…</span>
+          <span class="badge">支持应用内自动更新</span>
+          <span class="badge">78张韦特全图鉴</span>
+        </div>
+      </div>
+
+      <div class="panel">
+        <div class="section-title">安卓官方签名安装包 (.apk)</div>
+        <p class="desc">
+          国内手机免梯子直连下载，采用固定数字签名，覆盖安装自动保留全部历史抽牌记录，且内置自动更新检测。
+        </p>
+        <a
+          id="btnApk1"
+          href="https://hk.gh-proxy.org/https://github.com/larxgupaexvhjo4-spec/rws-tarot-release/releases/latest/download/aiqing-tarot-release-signed.apk"
+          class="btn-primary"
+        >
+          立即下载安卓版 APK（通道一 · 香港高速）
+        </a>
+        <a
+          id="btnApk2"
+          href="https://gh-proxy.org/https://github.com/larxgupaexvhjo4-spec/rws-tarot-release/releases/latest/download/aiqing-tarot-release-signed.apk"
+          class="btn-secondary"
+        >
+          安卓备用下载（通道二 · 主加速节点）
+        </a>
+        <a
+          id="btnApk3"
+          href="https://gh-proxy.com/https://github.com/larxgupaexvhjo4-spec/rws-tarot-release/releases/latest/download/aiqing-tarot-release-signed.apk"
+          class="btn-secondary"
+        >
+          安卓备用下载（通道三 · 镜像节点）
+        </a>
+      </div>
+
+      <div class="notes-box">
+        <div class="section-title">最近更新内容</div>
+        <ul id="notesList" class="notes-list">
+          <li>首页牌阵入口与今日一牌、结果分享图与心情笔记</li>
+          <li>支持安卓应用内自动更新，覆盖升级保留激活与记录</li>
+        </ul>
+      </div>
+
+      <p class="footer">爱情塔罗 · 作者：柳树·有狐</p>
+    </div>
+
+    <script>
+      (function init() {
+        var ua = navigator.userAgent || '';
+        if (/MicroMessenger/i.test(ua)) {
+          document.getElementById('wechatTip').style.display = 'block';
+        }
+
+        var repo = 'larxgupaexvhjo4-spec/rws-tarot-release';
+        var ts = Math.floor(Date.now() / 30000);
+        var manifestCandidates = [
+          './version.json?t=' + Date.now(),
+          'https://gh-proxy.org/https://raw.githubusercontent.com/' + repo + '/main/version.json?t=' + ts,
+          'https://cdn.jsdelivr.net/gh/' + repo + '@main/version.json',
+          'https://raw.githubusercontent.com/' + repo + '/main/version.json?t=' + ts
+        ];
+
+        function tryFetch(idx) {
+          if (idx >= manifestCandidates.length) return;
+          fetch(manifestCandidates[idx], { cache: 'no-store' })
+            .then(function (r) {
+              if (!r.ok) throw new Error('not ok');
+              return r.json();
+            })
+            .then(function (m) {
+              if (!m || !m.version) throw new Error('invalid');
+              document.getElementById('verBadge').textContent = '最新版本 v' + m.version;
+              if (Array.isArray(m.apkUrls) && m.apkUrls.length > 0) {
+                if (m.apkUrls[0]) document.getElementById('btnApk1').href = m.apkUrls[0];
+                if (m.apkUrls[1]) document.getElementById('btnApk2').href = m.apkUrls[1];
+                if (m.apkUrls[2]) document.getElementById('btnApk3').href = m.apkUrls[2];
+              }
+              if (Array.isArray(m.notes) && m.notes.length > 0) {
+                var ul = document.getElementById('notesList');
+                ul.innerHTML = '';
+                m.notes.forEach(function (n) {
+                  var li = document.createElement('li');
+                  li.textContent = n;
+                  ul.appendChild(li);
+                });
+              }
+            })
+            .catch(function () {
+              tryFetch(idx + 1);
+            });
+        }
+        tryFetch(0);
+      })();
+    </script>
+  </body>
+</html>
